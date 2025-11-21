@@ -1,0 +1,40 @@
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<button id="btn">Submit</button>
+<ul>
+  <li>
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum autem, hic
+    unde eum aut possimus ut dolorum voluptatum laborum, aliquam modi odit
+    perferendis voluptate. Explicabo facilis dolorum deleniti ipsa animi.
+  </li>
+  <li>
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum autem, hic
+    unde eum aut possimus ut dolorum voluptatum laborum, aliquam modi odit
+    perferendis voluptate. Explicabo facilis dolorum deleniti ipsa animi.
+  </li>
+  <li>
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum autem, hic
+    unde eum aut possimus ut dolorum voluptatum laborum, aliquam modi odit
+    perferendis voluptate. Explicabo facilis dolorum deleniti ipsa animi.
+  </li>
+  <li>
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum autem, hic
+    unde eum aut possimus ut dolorum voluptatum laborum, aliquam modi odit
+    perferendis voluptate. Explicabo facilis dolorum deleniti ipsa animi.
+  </li>
+  <li>
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum autem, hic
+    unde eum aut possimus ut dolorum voluptatum laborum, aliquam modi odit
+    perferendis voluptate. Explicabo facilis dolorum deleniti ipsa animi.
+  </li>
+</ul>
+<script>
+  $("#btn").click(function () {
+    $("li:first").css("background-color", "yelloW");
+    $("li:eq(1)").css("background-color", "pink");
+    $("li:eq(2)").css("background-color", "blue");
+    $("li:eq(3)").css("background-color", "green");
+    $("li:last").css("background-color", "grey");
+    $("li:odd").css("border", "solid");
+    $("li:gt(2)").css("text-transform", "uppercase");
+  });
+</script>

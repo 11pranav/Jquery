@@ -1,0 +1,19 @@
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<!-- //jquery travel function -->
+<u1>
+  <li>orage</li>
+  <li>mango</li>
+  <li id="fruite">apple</li>
+  <li>grapes</li>
+  <li>sapota</li>
+</u1>
+<script>
+  $("#fruite").click(function () {
+    $(this).css("background-color", "grey");
+    $(this).prev().css("background-color", "lightblue");
+    $(this).nextAll().css("background-color", "lightblue");
+    $(this).prevAll().css("font-size", "20px");
+    $(this).siblings().css("text-align", "right");
+    $(this).parent().css("border", "solid");
+  });
+</script>
